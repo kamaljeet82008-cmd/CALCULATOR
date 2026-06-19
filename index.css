@@ -1,34 +1,51 @@
-body{
-    
-    display:flex;
+body {
+
+    display: flex;
     justify-content: center;
-   
 
-    
-   
+
+
+
 }
-#calc{
-    display:flex;
-    align-items:flex-end;
-    flex-flow:row wrap;
+
+#calc {
+    display: flex;
+    align-items: flex-end;
+    flex-flow: row wrap;
     justify-content: space-around;
-    align-content:flex-end;
-    height:250px;
-    width:220px;
-    background-color:black;
-    color:white;
-  
+    align-content: flex-end;
+    height: 250px;
+    width: 220px;
+    background-color: black;
+    color: white;
+
 
 }
-button
-{
-  
+
+
+.display input {
+
+    height: 50px;
+    width: 203px;
     margin-bottom: 5px;
     margin-top: 5px;
-    border-radius:15%;
+    text-align: end;
 
-  
+}
+i {
+    font-size: 15px;
+}
+button {
 
-    height:25px;
-    width:50px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    margin-left: 5px;
+
+
+    border-radius: 15%;
+
+
+
+    height: 25px;
+    width: 50px;
 }
